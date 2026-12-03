@@ -1,0 +1,2 @@
+# Session logs from the coding harness hold every prompt and tool result.
+.sessions/
